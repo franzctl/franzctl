@@ -1,6 +1,6 @@
 # Franz Schkommodau
 
-Ich mache eine Umschulung zum **Fachinformatiker für Systemintegration** am BfW Dresden, Abschluss 2027. Mein Fundament sind Linux, Netzwerk und Virtualisierung, Automatisierung ist mein Hebel, defensive Security meine Haltung.
+Ich mache eine Umschulung zum **Fachinformatiker für Systemintegration** am BfW Dresden, Abschluss Januar 2028. Mein Fundament sind Linux, Netzwerk und Virtualisierung, Automatisierung ist mein Hebel, defensive Security meine Haltung.
 
 Ich suche ein **Praktikum mit Perspektive auf Übernahme** im Raum Dresden: Systemintegration, IT-Betrieb oder Infrastruktur, langfristig in Richtung DevOps und Security.
 

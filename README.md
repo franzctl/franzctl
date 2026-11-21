@@ -1,16 +1,27 @@
-## Hi there 👋
+# Franz Schkommodau
 
-<!--
-**franzctl/franzctl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich mache eine Umschulung zum **Fachinformatiker für Systemintegration** am BfW Dresden, Abschluss 2027. Mein Fundament sind Linux, Netzwerk und Virtualisierung, Automatisierung ist mein Hebel, defensive Security meine Haltung.
 
-Here are some ideas to get you started:
+Ich suche ein **Praktikum mit Perspektive auf Übernahme** im Raum Dresden: Systemintegration, IT-Betrieb oder Infrastruktur, langfristig in Richtung DevOps und Security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projekte
+
+- **Interne PKI mit step-ca:** Konzept und Testaufbau eines Zertifikatsservers für die Lernfirma, damit interne Dienste ohne Zertifikatswarnungen laufen. Traefik als Reverse Proxy, EAP-TLS-Demo über RADIUS, Projekt- und Kundendokumentation nach IHK-Vorgaben.
+- **Kernel für das Huawei MateBook E 2022:** Unter neueren Kerneln scheiterte die Bildausgabe des Tablets (Regression im Intel-Grafiktreiber i915 beim Dual-Link-DSI-Panel). Ursache eingegrenzt, den letzten funktionierenden Kernel 6.1.4 selbst gebaut und als RPM paketiert, dazu eine Installationsanleitung für Kollegen mit demselben Gerät.
+- **IT-Rechner:** Java-Anwendung mit Android-App für Subnetting, Umrechnungen und ein Nachschlagewerk zu Adressbereichen, Ports und VLANs. Als Schulprojekt entstanden und seitdem weiterentwickelt, inklusive erster JUnit-Tests.
+- **IK-Rechner** *(in Arbeit)*: Rechner für Industriekaufleute auf Wunsch eines Mitumschülers. Kalkulationsschemata als Vorlagen zum Ausfüllen, ein gemeinsamer Kern für Desktop und Android.
+
+## In der Lernfirma
+
+In unserer Lernfirma (simuliertes Unternehmen) betreue ich im Team die Infrastruktur:
+
+- OPNsense-Firewall als HA-Paar und ein WireGuard-Tunnel, der einen Ausweichraum über OpenWrt ans Hauptnetz anbindet
+- Proxmox-Cluster mit zwei Knoten und Proxmox Backup Server
+- Samba-Fileserver als schlanker LXC-Container statt einer TrueNAS-VM, Rechte über POSIX-ACLs, produktiv seit August 2026
+- Wiki mit BookStack in Docker
+
+## Werkzeuge
+
+Debian · Fedora · Proxmox VE · LXC · Docker · OPNsense · WireGuard · OpenWrt · step-ca · Traefik · Samba · Bash · Python · Java · Android · Git
+
+**Als Nächstes:** eigenes Homelab auf Proxmox, Ansible, Kotlin

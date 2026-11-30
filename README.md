@@ -1,22 +1,37 @@
 # Franz Schkommodau
 
-Ich mache eine Umschulung zum **Fachinformatiker für Systemintegration** am BfW Dresden, Abschluss Januar 2028. Mein Fundament sind Linux, Netzwerk und Virtualisierung, Automatisierung ist mein Hebel, defensive Security meine Haltung.
+**Umschüler Fachinformatiker für Systemintegration** · BfW Dresden · Abschluss Januar 2028
 
-Ich suche ein **Praktikum mit Perspektive auf Übernahme** im Raum Dresden: Systemintegration, IT-Betrieb oder Infrastruktur, langfristig in Richtung DevOps und Security.
+Ich baue, härte und betreibe Linux-Infrastruktur und automatisiere, was sich wiederholt.
 
-Alle Projekte mit Beschreibung stehen auf **[franzctl.github.io](https://franzctl.github.io)**. Die Projektliste dort entsteht automatisch aus meinen Repos, die wichtigsten sind hier unten angeheftet.
+**Ich suche:** ein Praktikum ab Juni 2027 im Raum Dresden mit Übernahmeperspektive, in Systemadministration und Infrastruktur, langfristig Richtung DevOps und defensive Security.
 
-## In der Lernfirma
+## Ausgewählte Projekte
 
-In unserer Lernfirma (simuliertes Unternehmen) betreue ich im Team die Infrastruktur:
+- **[zertifikatsserver-pki](https://github.com/franzctl/zertifikatsserver-pki)**: interne PKI mit step-ca, Traefik und mTLS, mit Nutzwertanalyse, Tests und Lessons Learned (FISI-Projektarbeit)
+- **[matebook-e-2022-kernel](https://github.com/franzctl/matebook-e-2022-kernel)**: Kernel-Fehlersuche (drm/i915), RPM-Paketierung und reproduzierbarer Build per GitHub Actions
+- **[it-rechner](https://github.com/franzctl/it-rechner)**: mein erstes Programmierprojekt, ein Desktop- und Android-Tool mit JUnit-Tests und automatischen Releases
 
-- Betreuung der OPNsense-Firewall und VPN-Anbindung eines zweiten Raums mit WireGuard
-- Virtualisierung mit Proxmox VE, Sicherung mit Proxmox Backup Server
-- Samba-Fileserver als schlanker LXC-Container statt einer TrueNAS-VM, Rechte über POSIX-ACLs, produktiv seit August 2026
-- Wiki mit BookStack in Docker
+## Praxis in der Lernfirma
+
+- Betreuung der OPNsense-Firewall, dazu die WireGuard-Anbindung eines zweiten Raums
+- Proxmox-VE-Cluster mit Proxmox Backup Server
+- Samba-Fileserver als LXC mit POSIX-ACLs, produktiv seit August 2026
+- BookStack-Wiki in Docker
+
+## Aktuell in Arbeit
+
+Homelab als Code: Debian, Docker und Ansible (SSH-Härtung, Firewall), danach Monitoring.
 
 ## Werkzeuge
 
-Debian · Fedora · Proxmox VE · LXC · Docker · OPNsense · WireGuard · OpenWrt · step-ca · Traefik · Samba · Bash · Python · Java · Android · Git · GitHub Actions
+| Bereich | Werkzeuge |
+|---|---|
+| System | Debian, Fedora, Proxmox VE, LXC, Docker |
+| Netzwerk | OPNsense, WireGuard, OpenWrt, Traefik, step-ca |
+| Automatisierung | Bash, Python, Git, GitHub Actions |
+| Entwicklung | Java, Android |
 
-**Als Nächstes:** eigenes Homelab auf Proxmox, Ansible, Kotlin
+## Kontakt
+
+[Website](https://franzctl.github.io) · [LinkedIn](https://www.linkedin.com/in/franz-schkommodau)

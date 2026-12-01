@@ -34,4 +34,4 @@ Homelab als Code: Debian, Docker und Ansible (SSH-Härtung, Firewall), danach Mo
 
 ## Kontakt
 
-[Website](https://franzctl.github.io) · [LinkedIn](https://www.linkedin.com/in/franz-schkommodau)
+[Website](https://franzctl.github.io) · [LinkedIn](https://www.linkedin.com/in/franz-schkommodau) · [Xing](https://www.xing.com/profile/Franz_Schkommodau023590) · [E-Mail](mailto:franz.schkommodau.periscope013@passinbox.com)
